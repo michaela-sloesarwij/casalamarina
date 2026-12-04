@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Casa La Marina Oasis">
+  <rect x="4" y="4" width="120" height="120" rx="60" fill="#e9f3f5"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#91bdc9" stroke-width="2"/>
+  <path d="M36 75 64 48l28 27v25H36z" fill="none" stroke="#3f7b90" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M54 100V79h20v21" fill="none" stroke="#3f7b90" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M44 41c8 0 13 5 14 13-8 0-13-5-14-13Zm25-8c0 8-4 14-12 17 0-9 4-14 12-17Zm6 17c7-4 14-3 20 3-7 5-14 4-20-3Z" fill="#748d73"/>
+  <path d="M64 40v9" stroke="#748d73" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
