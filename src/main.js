@@ -383,7 +383,7 @@ const copy = {
   },
   es: {
     pageTitle: "Villa tipo quad en venta en La Marina | Casa La Marina",
-    pageDescription: "Villa tipo quad en venta, lista para entrar, en La Marina, San Fulgencio. 109 m² construidos, parcela aprox. 170 m², 3 dormitorios y piscina. 292.000 €.",
+    pageDescription: "Villa tipo quad en venta en La Marina, San Fulgencio. 109 m² construidos, parcela aprox. 170 m², 3 dormitorios y piscina comunitaria. 292.000 €.",
     skip: "Ir al contenido",
     navLabel: "Navegación principal",
     languageSwitch: "Elegir idioma",
