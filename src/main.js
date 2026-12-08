@@ -46,7 +46,7 @@ const copy = {
     gallery: {
       kicker: "02 · EEN KIJKJE BINNEN",
       title: "Foto's van de woning",
-      intro: "De gemarkeerde [FOTO: ...]-plaatsen wachten op de echte woningbeelden. De hoofdfoto in de hero is tot die tijd duidelijk als illustratief aangeduid.",
+      intro: "Hieronder staan zeven geselecteerde foto’s van de woning. De hero-afbeelding blijft duidelijk als sfeerbeeld aangeduid, omdat er nog geen volledige foto van de gevel beschikbaar is.",
       filters: ["Alles","Binnen","Buiten"],
       all: "all", inside: "inside", outdoor: "outdoor", pool: "pool",
       slotCount: "fotovakken",
