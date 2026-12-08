@@ -1,6 +1,6 @@
 import "./styles.css";
 
-const HERO_IMAGE = "/manus-storage/public/async-images/4QBN2iSFPrQfuhKRcPirU6/image-1.webp";
+const HERO_IMAGE = "/images/hero-illustration.webp";
 
 // Add owner contact details here before launch. WhatsApp format: international digits only, e.g. 34600111222.
 const OWNER_CONTACT = {
@@ -39,19 +39,15 @@ const copy = {
       kicker: "01 · DE PLEK",
       title: "Over Casa La Marina Oasis",
       ownerIntro: "Welkom op de website van Casa La Marina Oasis. Wij verkopen ons huis zelf, rechtstreeks aan de volgende eigenaar. We hebben de gegevens die we kunnen bevestigen hier overzichtelijk verzameld, zodat u rustig kunt bekijken of de woning bij u past. Het huis ligt in een community van 44 woningen met toegang tot een gemeenschappelijk zwembad; de zee ligt op ongeveer 6 km. Heeft u vragen of wilt u de woning bekijken? Neem gerust rechtstreeks contact met ons op. We beantwoorden uw vragen persoonlijk en plannen graag een bezichtiging of videocall.",
-      intro: "Een gerenoveerde quadvilla met tuin en gemeenschappelijk zwembad, in een community van 44 woningen aan de Costa Blanca.",
-      cards: [
-        { title: "Gerenoveerd · bouwjaar 2010", body: "109 m² bebouwde oppervlakte, met 3 slaapkamers en 3 badkamers. Eén slaapkamer heeft een ensuite badkamer en directe toegang tot een dakterras." },
-        { title: "Tuin en gemeenschappelijk zwembad", body: "Eigen buitenruimte met tuin en twee schuurtjes, in een community van 44 woningen met toegang tot het gemeenschappelijke zwembad." },
-        { title: "Meubels in overleg", body: "Meubels kunnen eventueel in overleg worden overgenomen. Voorzieningen en specifieke renovatiepunten worden nog aangevuld." },
-      ],
+      intro: "Een gerenoveerde quadvilla in Residencial Bungavillas Sol, binnen Urbanización La Marina Oasis. De woning heeft een eigen tuin en toegang tot het gemeenschappelijke zwembad van de community met 44 woningen.",
+      cards: [{"title": "Gerenoveerd · bouwjaar 2010","body": "109 m² bebouwde oppervlakte, een aparte keuken en lichte woonkamer, 3 slaapkamers en 3 badkamers. Eén slaapkamer heeft een ensuite badkamer en directe toegang tot een dakterras."},{"title": "Terrassen en solarium","body": "Twee terrassen op de begane grond: een tuin met overdekte veranda en een patio naast de keuken. De bovenste slaapkamer heeft een balkon; het solarium biedt volgens de eigenaar de hele dag zon, privacy en vrij uitzicht."},{"title": "Eigen tuin, bewonerszwembad","body": "Een eigen perceel met tuin en twee schuurtjes, plus toegang tot het grote gemeenschappelijke zwembad dat alleen voor bewoners is."}],
       note: "De woninggegevens zijn aangeleverd door de eigenaar. Nog ontbrekende details staan duidelijk als invulvelden vermeld.",
     },
     gallery: {
       kicker: "02 · EEN KIJKJE BINNEN",
       title: "Foto's van de woning",
       intro: "De gemarkeerde [FOTO: ...]-plaatsen wachten op de echte woningbeelden. De hoofdfoto in de hero is tot die tijd duidelijk als illustratief aangeduid.",
-      filters: ["Alles", "Binnen", "Buiten & dakterras", "Zwembad & omgeving"],
+      filters: ["Alles","Binnen","Buiten"],
       all: "all", inside: "inside", outdoor: "outdoor", pool: "pool",
       slotCount: "fotovakken",
       slotLabel: "Fotovak voor de woning",
@@ -60,10 +56,12 @@ const copy = {
       emptyTitle: "Nog geen woningfoto beschikbaar",
       emptyBody: "Dit vak blijft een placeholder totdat het echte woningbeeld is geüpload.",
       close: "Sluiten",
-      photoNames: [
-        "[FOTO: Hoofdfoto/voortuin met roze bougainvillea en buitentafel — 1000095964_2.jpg]", "[FOTO: Overdekt verhoogd terras (porche) met linnen gordijnen — 1000101986.png]", "[FOTO: Beschutte buitenzithoek in de tuin — 1000095962_2.jpg]", "[FOTO: Zijtuin met schaduwdoek en berging — 1000101984.png]", "[FOTO: Badkamer met glazen douchecabine — 1000096690.jpg]", "[FOTO: Marmeren trappenhuis — 1000096702.jpg]", "[FOTO: Eethoek met hanglamp]", "[FOTO: Tweede badkamer]", "[FOTO: Logeerkamer]", "[FOTO: Zonsondergang vanaf het dakterras]", "[FOTO: Woonkamer en keuken]", "[FOTO: Slaapkamers, inclusief ensuite en eigen dakterras]", "[FOTO: Solarium overdag]", "[FOTO: Twee schuurtjes]", "[FOTO: Voorgevel en straatbeeld]", "[FOTO: Gemeenschappelijk zwembad]",
-      ],
+      photoNames: ["Tuin en terras — overzicht","Overdekte veranda en toegang","Terras met eettafel en zitplek","Kamer met blauwgroene zitbank","Badkamer met gebogen douchecabine","Badkamer met hoekdouche","Tuin met bougainvillea en zitplek"],
       photoAltSuffix: "[FOTO: nog uploaden]",
+      photoCount: "foto's",
+      categoryLabels: {"inside": "Binnen","outdoor": "Buiten"},
+      photoHeading: "Woningfoto",
+      footnote: "De hero-afbeelding blijft illustratief; in de aangeleverde selectie ontbreekt een duidelijk overzicht van de volledige gevel.",
     },
     specs: {
       kicker: "03 · HELDER EN TRANSPARANT",
@@ -75,24 +73,8 @@ const copy = {
       addressLabel: "Ligging",
       addressValue: "Calle Winston Churchill, Urbanización La Marina Oasis, 03177 San Fulgencio (Alicante, Valencia)",
       communityLabel: "Community",
-      communityValue: "44 woningen · toegang tot gemeenschappelijk zwembad",
-      rows: [
-        ["Woningtype", "Gerenoveerde quadvilla"],
-        ["Bouwjaar", "2010"],
-        ["Bebouwde oppervlakte", "109 m²"],
-        ["Kadastrale registratie", "Urbano / Residencial · Sector 4, Parcela 119"],
-        ["Indeling", "3 slaapkamers · 3 badkamers · 1 ensuite slaapkamer"],
-        ["Dakterras bij slaapkamer", "Direct bereikbaar vanuit de ensuite slaapkamer"],
-        ["Solarium / dakterras", "Aanwezig"],
-        ["Buitenruimte", "Tuin en 2 schuurtjes"],
-        ["Meubels", "Eventueel ter overname in overleg"],
-        ["Specifieke renovatiepunten", "[INVULLEN: uitgevoerde renovatiewerkzaamheden]"],
-        ["Airconditioning", "3 units voor verwarmen en koelen"],
-        ["Rolluiken", "Alle ramen hebben rolluiken"],
-        ["Plafondventilatoren", "Woonkamer: 1; 2 slaapkamers: elk 1"],
-        ["Keukenapparatuur", "Koel-vriescombinatie, vaatwasser, wasmachine, inductiekookplaat, oven en afzuigkap"],
-        ["Staat van de woning", "Instapklaar"],
-      ],
+      communityValue: "Residencial Bungavillas Sol · 44 woningen · groot gemeenschappelijk bewonerszwembad",
+      rows: [["Woningtype","Gerenoveerde quadvilla"],["Bouwjaar","2010"],["Bebouwde oppervlakte","109 m²"],["Kadastrale registratie","Urbano / Residencial · Sector 4, Parcela 119"],["Indeling","3 slaapkamers · 3 badkamers · 1 ensuite slaapkamer · aparte keuken · woonkamer"],["Terrassen begane grond","Overdekte veranda en patio naast de keuken"],["Balkon","Aansluitend aan de bovenste slaapkamer"],["Dakterras bij slaapkamer","Direct bereikbaar vanuit de ensuite slaapkamer"],["Solarium / dakterras","Hele dag zon, privacy en vrij uitzicht (volgens de eigenaar)"],["Buitenruimte","Eigen perceel met tuin en 2 schuurtjes; toegang tot gemeenschappelijk bewonerszwembad"],["Staat","Uitstekend onderhouden en instapklaar, volgens de eigenaar"],["Meubels","Eventueel ter overname in overleg"],["Specifieke renovatiepunten","[INVULLEN: uitgevoerde renovatiewerkzaamheden]"],["Airconditioning","3 units voor verwarmen en koelen"],["Rolluiken","Alle ramen hebben rolluiken"],["Plafondventilatoren","Woonkamer: 1; 2 slaapkamers: elk 1"],["Keukenapparatuur","Koel-vriescombinatie, vaatwasser, wasmachine, inductiekookplaat, oven en afzuigkap"]],
       costRows: [["IBI (onroerendezaakbelasting)", "[INVULLEN: jaarlijks bedrag IBI]"], ["Basura (afvalheffing)", "[INVULLEN: jaarlijks bedrag Basura]"], ["Comunidad / VvE", "[INVULLEN: jaarlijkse communitykosten]"]],
 
       documents: ["Escritura (eigendomsakte)", "Nota Simple", "Licencia de Ocupación", "Energielabel / CEE"],
@@ -111,7 +93,10 @@ const copy = {
       travel: [["Bushalte", "ca. 300 m"], ["Voorzieningen en centrum", "ca. 1 km"], ["Polikliniek", "ca. 2 km"], ["Huisarts", "ca. 5 km"], ["Strand / zee", "ca. 6 km"], ["Golfbaan en ziekenhuis", "ca. 10 km"], ["Luchthaven Alicante", "ca. 25 km"]],
       travelNote: "Afstanden zijn bij benadering zoals opgegeven door de eigenaar.",
       areaTitle: "Een buurt met ruimte om te genieten",
-      areaBody: "La Marina ligt aan de Costa Blanca, met strand, natuur en dagelijkse voorzieningen binnen bereik.",
+      areaBody: "Cafés, bars, apotheken en drie grote supermarkten (Lidl, Aldi en Mercadona) liggen volgens de verkoopinformatie op loopafstand.",
+      travelTimeTitle: "Reistijden uit de verkoopinformatie",
+      travelTimes: [["Stranden en La Marina Resort","ca. 10 min"],["Torrevieja","ca. 20 min"],["Luchthaven Alicante","ca. 25–30 min"]],
+      travelTimeNote: "Reistijden zoals opgegeven in het aangeleverde document; de vervoerswijze is niet vermeld.",
     },
     contact: {
       kicker: "05 · RECHTSTREEKS CONTACT",
@@ -178,19 +163,15 @@ const copy = {
       kicker: "01 · THE PLACE",
       title: "About Casa La Marina Oasis",
       ownerIntro: "Welcome to Casa La Marina Oasis. We are selling our home privately, directly to its next owner. We have gathered the details we can confirm here, so you can take your time deciding whether the property might suit you. The house is part of a community of 44 homes with access to a communal pool, and the sea is about 6 km away. If you have any questions or would like to view the property, please contact us directly. We will be happy to answer personally and arrange a viewing or video call.",
-      intro: "A renovated quad villa with a garden and communal pool, in a community of 44 homes on the Costa Blanca.",
-      cards: [
-        { title: "Renovated · built in 2010", body: "109 m² of built area, with 3 bedrooms and 3 bathrooms. One bedroom has an ensuite bathroom and direct access to a rooftop terrace." },
-        { title: "Garden and communal pool", body: "Private outdoor space with a garden and two sheds, in a community of 44 homes with access to a communal swimming pool." },
-        { title: "Furniture by agreement", body: "Furniture may be available to take over by agreement. Features and specific renovation details will be added when confirmed." },
-      ],
+      intro: "A renovated quad villa in Residencial Bungavillas Sol, within Urbanización La Marina Oasis. The home has its own garden and access to the communal pool in a 44-home community.",
+      cards: [{"title": "Renovated · built in 2010","body": "109 m² of built area, a separate kitchen and bright living room, 3 bedrooms and 3 bathrooms. One bedroom has an ensuite bathroom and direct access to a rooftop terrace."},{"title": "Terraces and rooftop solarium","body": "Two ground-floor terraces: a garden with a covered veranda and a patio beside the kitchen. The upper bedroom has a balcony; the owner describes the rooftop solarium as sunny throughout the day, private and open to the views."},{"title": "Private garden, residents’ pool","body": "A private plot with a garden and two sheds, plus access to the large communal swimming pool reserved for residents."}],
       note: "Property details were supplied by the owner. Any outstanding information is clearly marked for completion.",
     },
     gallery: {
       kicker: "02 · TAKE A LOOK AROUND",
       title: "Photos of the property",
-      intro: "The marked [FOTO: ...] spaces are reserved for genuine property images. The hero image is clearly labelled as illustrative until the main photo is added.",
-      filters: ["All", "Inside", "Outside & rooftop", "Pool & surroundings"],
+      intro: "Seven selected property photos are shown below. The hero illustration remains clearly labelled because a full-façade photo is not yet available.",
+      filters: ["All","Inside","Outside"],
       all: "all", inside: "inside", outdoor: "outdoor", pool: "pool",
       slotCount: "photo spaces",
       slotLabel: "Property photo space",
@@ -199,10 +180,12 @@ const copy = {
       emptyTitle: "No property photo yet",
       emptyBody: "This remains a placeholder until the genuine property photo is uploaded.",
       close: "Close",
-      photoNames: [
-        "[FOTO: Main photo/front garden with pink bougainvillea and outdoor table — 1000095964_2.jpg]", "[FOTO: Raised covered porch with linen curtains — 1000101986.png]", "[FOTO: Sheltered outdoor seating in the garden — 1000095962_2.jpg]", "[FOTO: Side garden with shade sail and shed — 1000101984.png]", "[FOTO: Bathroom with glass shower enclosure — 1000096690.jpg]", "[FOTO: Marble staircase — 1000096702.jpg]", "[FOTO: Dining area with pendant light]", "[FOTO: Second bathroom]", "[FOTO: Guest bedroom]", "[FOTO: Sunset from the rooftop terrace]", "[FOTO: Living room and kitchen]", "[FOTO: Bedrooms, including ensuite and private rooftop terrace]", "[FOTO: Solarium in daylight]", "[FOTO: Two sheds]", "[FOTO: Front of the house and street view]", "[FOTO: Communal swimming pool]",
-      ],
+      photoNames: ["Garden and patio overview","Covered porch and entrance","Terrace seating and dining table","Room with blue-green sofa","Bathroom with curved shower enclosure","Bathroom with corner shower","Bougainvillea and garden seating"],
       photoAltSuffix: "[FOTO: upload pending]",
+      photoCount: "photos",
+      categoryLabels: {"inside": "Inside","outdoor": "Outside"},
+      photoHeading: "Property photo",
+      footnote: "The hero image remains illustrative; none of the supplied photos gives a clear overview of the whole façade.",
     },
     specs: {
       kicker: "03 · CLEAR AND TRANSPARENT",
@@ -214,24 +197,8 @@ const copy = {
       addressLabel: "Location",
       addressValue: "Calle Winston Churchill, Urbanización La Marina Oasis, 03177 San Fulgencio (Alicante, Valencia)",
       communityLabel: "Community",
-      communityValue: "44 homes · access to a communal swimming pool",
-      rows: [
-        ["Property type", "Renovated quad villa"],
-        ["Year built", "2010"],
-        ["Built area", "109 m²"],
-        ["Cadastral registration", "Urbano / Residencial · Sector 4, Parcela 119"],
-        ["Layout", "3 bedrooms · 3 bathrooms · 1 ensuite bedroom"],
-        ["Bedroom rooftop terrace", "Direct access from the ensuite bedroom"],
-        ["Solarium / rooftop terrace", "Present"],
-        ["Outdoor space", "Garden and 2 sheds"],
-        ["Furniture", "May be available by agreement"],
-        ["Specific renovation details", "[FILL IN: renovation work completed]"],
-        ["Air conditioning", "3 units for heating and cooling"],
-        ["Window shutters", "All windows have shutters"],
-        ["Ceiling fans", "Living room: 1; 2 bedrooms: 1 each"],
-        ["Kitchen appliances", "Fridge-freezer, dishwasher, washing machine, induction hob, oven and extractor hood"],
-        ["Condition", "Move-in ready"],
-      ],
+      communityValue: "Residencial Bungavillas Sol · 44 homes · large residents-only communal pool",
+      rows: [["Property type","Renovated quad villa"],["Year built","2010"],["Built area","109 m²"],["Cadastral registration","Urbano / Residencial · Sector 4, Parcela 119"],["Layout","3 bedrooms · 3 bathrooms · 1 ensuite bedroom · separate kitchen · living room"],["Ground-floor terraces","Covered veranda and patio beside the kitchen"],["Balcony","Adjoining the upper bedroom"],["Bedroom rooftop terrace","Direct access from the ensuite bedroom"],["Solarium / rooftop terrace","Sun throughout the day, privacy and open views (as described by the owner)"],["Outdoor space","Private plot with garden and 2 sheds; access to communal residents’ pool"],["Condition","Described by the owner as well maintained and move-in ready"],["Furniture","May be available by agreement"],["Specific renovation details","[FILL IN: renovation work completed]"],["Air conditioning","3 units for heating and cooling"],["Window shutters","All windows have shutters"],["Ceiling fans","Living room: 1; 2 bedrooms: 1 each"],["Kitchen appliances","Fridge-freezer, dishwasher, washing machine, induction hob, oven and extractor hood"]],
       costRows: [["IBI (property tax)", "[FILL IN: annual IBI amount]"], ["Basura (waste collection tax)", "[FILL IN: annual Basura amount]"], ["Comunidad / community fee", "[FILL IN: annual community fee]"]],
 
       documents: ["Escritura (title deed)", "Nota Simple", "Licencia de Ocupación (occupancy licence)", "Energy certificate / CEE"],
@@ -250,7 +217,10 @@ const copy = {
       travel: [["Bus stop", "approx. 300 m"], ["Amenities and town centre", "approx. 1 km"], ["Medical clinic", "approx. 2 km"], ["GP / family doctor", "approx. 5 km"], ["Beach / sea", "approx. 6 km"], ["Golf course and hospital", "approx. 10 km"], ["Alicante Airport", "approx. 25 km"]],
       travelNote: "Distances are approximate, as supplied by the owner.",
       areaTitle: "Room to enjoy the neighbourhood",
-      areaBody: "La Marina is on the Costa Blanca, with beach, nature and everyday amenities within reach.",
+      areaBody: "Cafés, bars, pharmacies and three major supermarkets (Lidl, Aldi and Mercadona) are described in the supplied listing as being within walking distance.",
+      travelTimeTitle: "Travel times in the supplied listing",
+      travelTimes: [["Beaches and La Marina Resort","approx. 10 min"],["Torrevieja","approx. 20 min"],["Alicante Airport","approx. 25–30 min"]],
+      travelTimeNote: "Times are as stated in the supplied document; mode of transport was not specified.",
     },
     contact: {
       kicker: "05 · CONTACT THE OWNERS",
@@ -317,19 +287,15 @@ const copy = {
       kicker: "01 · DER ORT",
       title: "Über Casa La Marina Oasis",
       ownerIntro: "Willkommen auf der Website von Casa La Marina Oasis. Wir verkaufen unser Haus privat und direkt an den nächsten Eigentümer. Wir haben die Angaben, die wir bestätigen können, hier übersichtlich zusammengestellt, damit Sie in Ruhe prüfen können, ob die Immobilie zu Ihnen passt. Das Haus liegt in einer Wohnanlage mit 44 Häusern und Zugang zum Gemeinschaftspool; das Meer ist etwa 6 km entfernt. Haben Sie Fragen oder möchten Sie das Haus besichtigen? Kontaktieren Sie uns gerne direkt. Wir beantworten Ihre Fragen persönlich und vereinbaren gerne eine Besichtigung oder einen Videoanruf.",
-      intro: "Eine renovierte Quad-Villa mit Garten und Gemeinschaftspool in einer Wohnanlage mit 44 Häusern an der Costa Blanca.",
-      cards: [
-        { title: "Renoviert · Baujahr 2010", body: "109 m² bebaute Fläche, mit 3 Schlafzimmern und 3 Badezimmern. Ein Schlafzimmer hat ein eigenes Bad und direkten Zugang zu einer Dachterrasse." },
-        { title: "Garten und Gemeinschaftspool", body: "Eigener Außenbereich mit Garten und zwei Schuppen, in einer Wohnanlage mit 44 Häusern und Zugang zum Gemeinschaftspool." },
-        { title: "Möbel nach Absprache", body: "Möbel können gegebenenfalls nach Absprache übernommen werden. Ausstattung und konkrete Renovierungsdetails werden noch ergänzt." },
-      ],
+      intro: "Eine renovierte Quad-Villa im Residencial Bungavillas Sol innerhalb der Urbanización La Marina Oasis. Zum Haus gehören ein eigener Garten und der Zugang zum Gemeinschaftspool der Wohnanlage mit 44 Häusern.",
+      cards: [{"title": "Renoviert · Baujahr 2010","body": "109 m² bebaute Fläche, separate Küche und helles Wohnzimmer, 3 Schlafzimmer und 3 Badezimmer. Ein Schlafzimmer hat ein eigenes Bad und direkten Zugang zu einer Dachterrasse."},{"title": "Terrassen und Dachsolarium","body": "Zwei Terrassen im Erdgeschoss: ein Garten mit überdachter Veranda und ein Patio neben der Küche. Das obere Schlafzimmer hat einen Balkon; laut Eigentümer bietet das Dachsolarium den ganzen Tag Sonne, Privatsphäre und freie Aussicht."},{"title": "Eigener Garten, Pool für Bewohner","body": "Ein eigenes Grundstück mit Garten und zwei Schuppen sowie Zugang zum großen Gemeinschaftspool, der den Bewohnern vorbehalten ist."}],
       note: "Die Angaben zur Immobilie wurden vom Eigentümer bereitgestellt. Offene Angaben sind deutlich als auszufüllen markiert.",
     },
     gallery: {
       kicker: "02 · EIN BLICK INS HAUS",
       title: "Fotos des Hauses",
-      intro: "Die markierten [FOTO: ...]-Plätze sind für echte Objektbilder vorgesehen. Das Hero-Bild bleibt bis zum Hinzufügen des Hauptfotos klar als Illustration gekennzeichnet.",
-      filters: ["Alle", "Innen", "Außen & Dachterrasse", "Pool & Umgebung"],
+      intro: "Unten sehen Sie sieben ausgewählte Fotos der Immobilie. Das Hero-Bild bleibt als Illustration gekennzeichnet, da noch kein Foto der gesamten Fassade vorliegt.",
+      filters: ["Alle","Innen","Außen"],
       all: "all", inside: "inside", outdoor: "outdoor", pool: "pool",
       slotCount: "Fotoplätze",
       slotLabel: "Platz für ein Objektfoto",
@@ -338,10 +304,12 @@ const copy = {
       emptyTitle: "Noch kein Objektfoto vorhanden",
       emptyBody: "Dieser Platz bleibt ein Platzhalter, bis das echte Objektfoto hochgeladen ist.",
       close: "Schließen",
-      photoNames: [
-        "[FOTO: Hauptfoto/Vorgarten mit rosa Bougainvillea und Gartentisch — 1000095964_2.jpg]", "[FOTO: Erhöhte überdachte Terrasse (Porche) mit Leinenvorhängen — 1000101986.png]", "[FOTO: Geschützte Sitzgruppe im Garten — 1000095962_2.jpg]", "[FOTO: Seitengarten mit Sonnensegel und Schuppen — 1000101984.png]", "[FOTO: Badezimmer mit Glasduschkabine — 1000096690.jpg]", "[FOTO: Marmortreppe — 1000096702.jpg]", "[FOTO: Essbereich mit Hängeleuchte]", "[FOTO: Zweites Badezimmer]", "[FOTO: Gästezimmer]", "[FOTO: Sonnenuntergang von der Dachterrasse]", "[FOTO: Wohnzimmer und Küche]", "[FOTO: Schlafzimmer, einschließlich Ensuite und eigener Dachterrasse]", "[FOTO: Solarium bei Tageslicht]", "[FOTO: Zwei Schuppen]", "[FOTO: Hausfront und Straßenansicht]", "[FOTO: Gemeinschaftspool]",
-      ],
+      photoNames: ["Garten und Terrasse — Übersicht","Überdachte Veranda und Zugang","Terrassensitzplatz und Esstisch","Zimmer mit blaugrünem Sofa","Badezimmer mit gebogener Duschkabine","Badezimmer mit Eckdusche","Bougainvillea und Sitzplatz im Garten"],
       photoAltSuffix: "[FOTO: Upload ausstehend]",
+      photoCount: "Fotos",
+      categoryLabels: {"inside": "Innen","outdoor": "Außen"},
+      photoHeading: "Objektfoto",
+      footnote: "Das Hero-Bild bleibt eine Illustration; keines der gelieferten Fotos zeigt die gesamte Fassade in einer klaren Übersicht.",
     },
     specs: {
       kicker: "03 · KLAR UND TRANSPARENT",
@@ -353,24 +321,8 @@ const copy = {
       addressLabel: "Lage",
       addressValue: "Calle Winston Churchill, Urbanización La Marina Oasis, 03177 San Fulgencio (Alicante, Valencia)",
       communityLabel: "Wohnanlage",
-      communityValue: "44 Häuser · Zugang zum Gemeinschaftspool",
-      rows: [
-        ["Haustyp", "Renovierte Quad-Villa"],
-        ["Baujahr", "2010"],
-        ["Bebaute Fläche", "109 m²"],
-        ["Katastereintrag", "Urbano / Residencial · Sector 4, Parcela 119"],
-        ["Raumaufteilung", "3 Schlafzimmer · 3 Badezimmer · 1 Schlafzimmer mit Ensuite-Bad"],
-        ["Dachterrasse am Schlafzimmer", "Direkter Zugang vom Schlafzimmer mit Ensuite-Bad"],
-        ["Solarium / Dachterrasse", "Vorhanden"],
-        ["Außenbereich", "Garten und 2 Schuppen"],
-        ["Möbel", "Gegebenenfalls nach Absprache zu übernehmen"],
-        ["Konkrete Renovierungsdetails", "[EINTRAGEN: ausgeführte Renovierungsarbeiten]"],
-        ["Klimaanlage", "3 Geräte zum Heizen und Kühlen"],
-        ["Rollläden", "An allen Fenstern"],
-        ["Deckenventilatoren", "Wohnzimmer: 1; 2 Schlafzimmer: je 1"],
-        ["Küchenausstattung", "Kühl-Gefrierkombination, Geschirrspüler, Waschmaschine, Induktionskochfeld, Backofen und Dunstabzugshaube"],
-        ["Zustand", "Bezugsfertig"],
-      ],
+      communityValue: "Residencial Bungavillas Sol · 44 Häuser · großer Gemeinschaftspool nur für Bewohner",
+      rows: [["Haustyp","Renovierte Quad-Villa"],["Baujahr","2010"],["Bebaute Fläche","109 m²"],["Katastereintrag","Urbano / Residencial · Sector 4, Parcela 119"],["Raumaufteilung","3 Schlafzimmer · 3 Badezimmer · 1 Ensuite-Schlafzimmer · separate Küche · Wohnzimmer"],["Terrassen im Erdgeschoss","Überdachte Veranda und Patio neben der Küche"],["Balkon","Direkt am oberen Schlafzimmer"],["Dachterrasse am Schlafzimmer","Direkter Zugang vom Schlafzimmer mit Ensuite-Bad"],["Solarium / Dachterrasse","Den ganzen Tag Sonne, Privatsphäre und freie Aussicht (laut Eigentümer)"],["Außenbereich","Eigenes Grundstück mit Garten und 2 Schuppen; Zugang zum Gemeinschaftspool für Bewohner"],["Zustand","Laut Eigentümer sehr gepflegt und bezugsfertig"],["Möbel","Gegebenenfalls nach Absprache zu übernehmen"],["Konkrete Renovierungsdetails","[EINTRAGEN: ausgeführte Renovierungsarbeiten]"],["Klimaanlage","3 Geräte zum Heizen und Kühlen"],["Rollläden","An allen Fenstern"],["Deckenventilatoren","Wohnzimmer: 1; 2 Schlafzimmer: je 1"],["Küchenausstattung","Kühl-Gefrierkombination, Geschirrspüler, Waschmaschine, Induktionskochfeld, Backofen und Dunstabzugshaube"]],
       costRows: [["IBI (Grundsteuer)", "[EINTRAGEN: jährlicher IBI-Betrag]"], ["Basura (Abfallgebühr)", "[EINTRAGEN: jährlicher Basura-Betrag]"], ["Comunidad / Gemeinschaftskosten", "[EINTRAGEN: jährliche Gemeinschaftskosten]"]],
 
       documents: ["Escritura (Eigentumsurkunde)", "Nota Simple", "Licencia de Ocupación (Nutzungsgenehmigung)", "Energieausweis / CEE"],
@@ -389,7 +341,10 @@ const copy = {
       travel: [["Bushaltestelle", "ca. 300 m"], ["Versorgung und Ortszentrum", "ca. 1 km"], ["Poliklinik", "ca. 2 km"], ["Hausarzt", "ca. 5 km"], ["Strand / Meer", "ca. 6 km"], ["Golfplatz und Krankenhaus", "ca. 10 km"], ["Flughafen Alicante", "ca. 25 km"]],
       travelNote: "Die Entfernungen sind ungefähre Angaben des Eigentümers.",
       areaTitle: "Raum, um die Umgebung zu genießen",
-      areaBody: "La Marina liegt an der Costa Blanca, mit Strand, Natur und täglichen Einkaufsmöglichkeiten in erreichbarer Nähe.",
+      areaBody: "Cafés, Bars, Apotheken und drei große Supermärkte (Lidl, Aldi und Mercadona) sollen laut den Verkaufsunterlagen zu Fuß erreichbar sein.",
+      travelTimeTitle: "Fahrzeiten laut Verkaufsunterlagen",
+      travelTimes: [["Strände und La Marina Resort","ca. 10 Min."],["Torrevieja","ca. 20 Min."],["Flughafen Alicante","ca. 25–30 Min."]],
+      travelTimeNote: "Die Zeiten stammen aus den bereitgestellten Unterlagen; die Verkehrsmittel wurden nicht angegeben.",
     },
     contact: {
       kicker: "05 · DIREKT MIT DEN EIGENTÜMERN",
@@ -456,19 +411,15 @@ const copy = {
       kicker: "01 · EL LUGAR",
       title: "Sobre Casa La Marina Oasis",
       ownerIntro: "Le damos la bienvenida a la web de Casa La Marina Oasis. Somos Paul y Michaëla y vendemos nuestra casa de forma particular, directamente a sus próximos propietarios. Hemos reunido aquí los datos que podemos confirmar para que pueda valorar con calma si la vivienda se ajusta a lo que busca. La casa forma parte de una comunidad de 44 viviendas con acceso a una piscina comunitaria; el mar está a unos 6 km. Si tiene alguna pregunta o desea visitar la vivienda, póngase en contacto con nosotros directamente. Estaremos encantados de responderle personalmente y concertar una visita o videollamada.",
-      intro: "Una villa tipo quad reformada, con jardín y piscina comunitaria, en una comunidad de 44 viviendas en la Costa Blanca.",
-      cards: [
-        { title: "Reformada · construida en 2010", body: "109 m² de superficie construida, con 3 dormitorios y 3 baños. Uno de los dormitorios tiene baño en suite y acceso directo a una terraza en la azotea." },
-        { title: "Jardín y piscina comunitaria", body: "Espacio exterior privado con jardín y dos cobertizos, en una comunidad de 44 viviendas con acceso a una piscina comunitaria." },
-        { title: "Mobiliario negociable", body: "El mobiliario se puede adquirir, si se desea, previo acuerdo. La vivienda está lista para entrar a vivir y cuenta con una cocina completa." },
-      ],
+      intro: "Villa tipo quad reformada en el Residencial Bungavillas Sol, dentro de la Urbanización La Marina Oasis. La vivienda tiene jardín propio y acceso a la piscina comunitaria de una comunidad de 44 viviendas.",
+      cards: [{"title": "Reformada · construida en 2010","body": "109 m² de superficie construida, cocina independiente y salón luminoso, 3 dormitorios y 3 baños. Un dormitorio tiene baño en suite y acceso directo a una terraza en la azotea."},{"title": "Terrazas y solárium","body": "Dos terrazas en la planta baja: un jardín con veranda cubierta y un patio junto a la cocina. El dormitorio superior tiene balcón; según los propietarios, el solárium disfruta de sol todo el día, privacidad y vistas despejadas."},{"title": "Jardín propio y piscina para residentes","body": "Parcela privada con jardín y dos cobertizos, además de acceso a la amplia piscina comunitaria, reservada para los residentes."}],
       note: "Los datos de la vivienda han sido facilitados por los propietarios. La información pendiente está claramente marcada para completar.",
     },
     gallery: {
       kicker: "02 · ECHA UN VISTAZO",
       title: "Fotos de la vivienda",
-      intro: "Los espacios marcados con [FOTO: ...] están reservados para imágenes reales de la vivienda. La imagen principal se identifica claramente como ilustrativa hasta que se añada la foto de la casa.",
-      filters: ["Todas", "Interior", "Exterior y azotea", "Piscina y alrededores"],
+      intro: "A continuación se muestran siete fotos seleccionadas de la vivienda. La imagen principal sigue identificada como ilustrativa, ya que aún no hay una foto completa de la fachada.",
+      filters: ["Todas","Interior","Exterior"],
       all: "all", inside: "inside", outdoor: "outdoor", pool: "pool",
       slotCount: "espacios para fotos",
       slotLabel: "Espacio para una foto de la vivienda",
@@ -477,10 +428,12 @@ const copy = {
       emptyTitle: "Aún no hay fotos de la vivienda",
       emptyBody: "Este espacio seguirá siendo un marcador de posición hasta que se suba una foto real de la vivienda.",
       close: "Cerrar",
-      photoNames: [
-        "[FOTO: Foto principal/jardín delantero con buganvilla rosa y mesa de exterior — 1000095964_2.jpg]", "[FOTO: Porche elevado y cubierto con cortinas de lino — 1000101986.png]", "[FOTO: Rincón de estar resguardado en el jardín — 1000095962_2.jpg]", "[FOTO: Jardín lateral con toldo de sombra y cobertizo — 1000101984.png]", "[FOTO: Baño con mampara de ducha de cristal — 1000096690.jpg]", "[FOTO: Escalera de mármol — 1000096702.jpg]", "[FOTO: Comedor con lámpara colgante]", "[FOTO: Segundo baño]", "[FOTO: Dormitorio de invitados]", "[FOTO: Atardecer desde la terraza de la azotea]", "[FOTO: Salón y cocina]", "[FOTO: Dormitorios, incluido el dormitorio con baño en suite y terraza privada en la azotea]", "[FOTO: Solárium de día]", "[FOTO: Dos cobertizos]", "[FOTO: Fachada de la casa y vista de la calle]", "[FOTO: Piscina comunitaria]",
-      ],
+      photoNames: ["Jardín y patio — vista general","Porche cubierto y acceso","Terraza con mesa y zona de estar","Habitación con sofá azul verdoso","Baño con mampara de ducha curva","Baño con ducha esquinera","Bugambilia y zona de estar en el jardín"],
       photoAltSuffix: "[FOTO: pendiente de subir]",
+      photoCount: "fotos",
+      categoryLabels: {"inside": "Interior","outdoor": "Exterior"},
+      photoHeading: "Foto de la vivienda",
+      footnote: "La imagen principal sigue siendo ilustrativa; ninguna de las fotos facilitadas muestra claramente toda la fachada.",
     },
     specs: {
       kicker: "03 · CLARIDAD Y TRANSPARENCIA",
@@ -492,24 +445,8 @@ const copy = {
       addressLabel: "Ubicación",
       addressValue: "Calle Winston Churchill, Urbanización La Marina Oasis, 03177 San Fulgencio (Alicante, Valencia)",
       communityLabel: "Comunidad",
-      communityValue: "44 viviendas · acceso a una piscina comunitaria",
-      rows: [
-        ["Tipo de vivienda", "Villa tipo quad reformada"],
-        ["Año de construcción", "2010"],
-        ["Superficie construida", "109 m²"],
-        ["Referencia catastral", "Urbano / Residencial · Sector 4, Parcela 119"],
-        ["Distribución", "3 dormitorios · 3 baños · 1 dormitorio con baño en suite"],
-        ["Terraza en la azotea junto al dormitorio", "Acceso directo desde el dormitorio con baño en suite"],
-        ["Solárium / terraza en la azotea", "Sí"],
-        ["Espacio exterior", "Jardín y 2 cobertizos"],
-        ["Mobiliario", "Posibilidad de adquirirlo previo acuerdo"],
-        ["Detalles concretos de la reforma", "[POR COMPLETAR: trabajos de reforma realizados]"],
-        ["Aire acondicionado", "3 unidades para frío y calor"],
-        ["Persianas", "En todas las ventanas"],
-        ["Ventiladores de techo", "Salón: 1; 2 dormitorios: 1 en cada uno"],
-        ["Equipamiento de cocina", "Frigorífico-congelador, lavavajillas, lavadora, placa de inducción, horno y campana extractora"],
-        ["Estado de la vivienda", "Lista para entrar a vivir"],
-      ],
+      communityValue: "Residencial Bungavillas Sol · 44 viviendas · amplia piscina comunitaria exclusiva para residentes",
+      rows: [["Tipo de vivienda","Villa tipo quad reformada"],["Año de construcción","2010"],["Superficie construida","109 m²"],["Referencia catastral","Urbano / Residencial · Sector 4, Parcela 119"],["Distribución","3 dormitorios · 3 baños · 1 dormitorio con baño en suite · cocina independiente · salón"],["Terrazas en planta baja","Veranda cubierta y patio junto a la cocina"],["Balcón","Junto al dormitorio superior"],["Terraza en la azotea junto al dormitorio","Acceso directo desde el dormitorio con baño en suite"],["Solárium / terraza en la azotea","Sol todo el día, privacidad y vistas despejadas (según los propietarios)"],["Espacio exterior","Parcela privada con jardín y 2 cobertizos; acceso a piscina comunitaria para residentes"],["Estado","Muy bien cuidada y lista para entrar a vivir, según los propietarios"],["Mobiliario","Posibilidad de adquirirlo previo acuerdo"],["Detalles concretos de la reforma","[POR COMPLETAR: trabajos de reforma realizados]"],["Aire acondicionado","3 unidades para frío y calor"],["Persianas","En todas las ventanas"],["Ventiladores de techo","Salón: 1; 2 dormitorios: 1 en cada uno"],["Equipamiento de cocina","Frigorífico-congelador, lavavajillas, lavadora, placa de inducción, horno y campana extractora"]],
       costRows: [["IBI (impuesto sobre bienes inmuebles)", "[POR COMPLETAR: importe anual del IBI]"], ["Basura (tasa de recogida de residuos)", "[POR COMPLETAR: importe anual de Basura]"], ["Comunidad / cuota comunitaria", "[POR COMPLETAR: cuota anual de comunidad]" ]],
       documents: ["Escritura", "Nota Simple", "Licencia de Ocupación", "Certificado energético / CEE"],
       documentState: "Según los propietarios, están disponibles",
@@ -527,7 +464,10 @@ const copy = {
       travel: [["Parada de autobús", "aprox. 300 m"], ["Servicios y centro", "aprox. 1 km"], ["Centro médico", "aprox. 2 km"], ["Médico de familia", "aprox. 5 km"], ["Playa / mar", "aprox. 6 km"], ["Campo de golf y hospital", "aprox. 10 km"], ["Aeropuerto de Alicante", "aprox. 25 km"]],
       travelNote: "Las distancias son aproximadas, según la información facilitada por los propietarios.",
       areaTitle: "Un barrio para disfrutar",
-      areaBody: "La Marina está en la Costa Blanca, con la playa, la naturaleza y los servicios cotidianos a mano.",
+      areaBody: "Según la información de venta, hay cafeterías, bares, farmacias y tres grandes supermercados (Lidl, Aldi y Mercadona) a poca distancia a pie.",
+      travelTimeTitle: "Tiempos de viaje según la información de venta",
+      travelTimes: [["Playas y La Marina Resort","aprox. 10 min"],["Torrevieja","aprox. 20 min"],["Aeropuerto de Alicante","aprox. 25–30 min"]],
+      travelTimeNote: "Tiempos indicados en el documento facilitado; no se especifica el medio de transporte.",
     },
     contact: {
       kicker: "05 · CONTACTO DIRECTO CON LOS PROPIETARIOS",
@@ -611,19 +551,23 @@ function featureCards(t) {
 }
 
 function photoData(t) {
-  const categories = ["outdoor", "outdoor", "outdoor", "outdoor", "inside", "inside", "inside", "inside", "inside", "outdoor", "inside", "inside", "outdoor", "outdoor", "outdoor", "pool"];
-  return t.gallery.photoNames.map((label, i) => ({
-    label,
-    category: categories[i],
-    later: true,
-  }));
+  const photos = [
+    { src: "/images/photo-01-garden-overview.webp", category: "outdoor" },
+    { src: "/images/photo-02-covered-veranda.webp", category: "outdoor" },
+    { src: "/images/photo-03-terrace-table.webp", category: "outdoor" },
+    { src: "/images/photo-04-interior-room.webp", category: "inside" },
+    { src: "/images/photo-05-bathroom-shower.webp", category: "inside" },
+    { src: "/images/photo-06-bathroom-corner-shower.webp", category: "inside" },
+    { src: "/images/photo-07-bougainvillea-garden.webp", category: "outdoor" },
+  ];
+  return photos.map((photo, index) => ({ ...photo, label: t.gallery.photoNames[index], index }));
 }
 
 function photoCards(t, filter = "all") {
-  return photoData(t).map((item, i) => ({ ...item, i })).filter((item) => filter === "all" || item.category === filter).map((item) => `
-    <button class="photo-card photo-card--${item.i % 5}" type="button" data-photo-index="${item.i}" aria-label="${item.label} — ${item.later ? t.gallery.later : t.gallery.slotPending}">
-      <span class="photo-art" aria-hidden="true"><span class="art-orb"></span><span class="art-hill art-hill--back"></span><span class="art-hill art-hill--front"></span><span class="photo-mark">${icon("camera", 26)}</span></span>
-      <span class="photo-caption"><span class="photo-name">${item.label}</span><span class="photo-status">${item.later ? t.gallery.later : t.gallery.slotPending}</span></span>
+  return photoData(t).filter((item) => filter === "all" || item.category === filter).map((item) => `
+    <button class="photo-card" type="button" data-photo-index="${item.index}" aria-label="${item.label}">
+      <span class="photo-art"><img src="${item.src}" alt="${item.label}" loading="lazy" decoding="async" /></span>
+      <span class="photo-caption"><span class="photo-name">${item.label}</span><span class="photo-status">${t.gallery.categoryLabels[item.category]}</span></span>
     </button>`).join("");
 }
 
@@ -689,9 +633,9 @@ function render() {
       <section class="gallery-section" id="fotos">
         <div class="container">
           <div class="section-heading section-heading--wide"><p class="eyebrow">${t.gallery.kicker}</p><h2>${t.gallery.title}</h2><p class="section-intro">${t.gallery.intro}</p></div>
-          <div class="gallery-toolbar"><div class="gallery-filters" role="group" aria-label="${t.gallery.title}">${t.gallery.filters.map((label, i) => `<button class="filter-button ${currentFilter === ["all", "inside", "outdoor", "pool"][i] ? "active" : ""}" data-filter="${["all", "inside", "outdoor", "pool"][i]} type="button" aria-pressed="${currentFilter === ["all", "inside", "outdoor", "pool"][i]}">${label}</button>`).join("")}</div><span class="gallery-count">${photoCount} ${t.gallery.slotCount}</span></div>
+          <div class="gallery-toolbar"><div class="gallery-filters" role="group" aria-label="${t.gallery.title}">${t.gallery.filters.map((label, i) => { const filter = ["all", "inside", "outdoor"][i]; return `<button class="filter-button ${currentFilter === filter ? "active" : ""}" data-filter="${filter}" type="button" aria-pressed="${currentFilter === filter}">${label}</button>`; }).join("")}</div><span class="gallery-count">${photoCount} ${t.gallery.photoCount}</span></div>
           <div class="gallery-grid">${photoCards(t, currentFilter)}</div>
-          <p class="gallery-footnote"><span>${icon("camera", 17)}</span>${t.gallery.intro}</p>
+          <p class="gallery-footnote"><span>${icon("camera", 17)}</span>${t.gallery.footnote}</p>
         </div>
       </section>
 
@@ -718,6 +662,8 @@ function render() {
             <div class="area-callout"><span class="area-icon">${icon("sunSmall", 22)}</span><div><h3>${t.location.areaTitle}</h3><p>${t.location.areaBody}</p></div></div>
             <h3 class="travel-heading">${t.location.travelTitle}</h3><dl class="travel-list">${t.location.travel.map(([label, value], i) => `<div class="travel-row"><dt><span class="travel-number">0${i + 1}</span>${label}</dt><dd>${value}</dd></div>`).join("")}</dl>
             <p class="travel-note">${t.location.travelNote}</p>
+            <h3 class="travel-heading travel-time-heading">${t.location.travelTimeTitle}</h3><dl class="travel-list">${t.location.travelTimes.map(([label, value], i) => `<div class="travel-row"><dt><span class="travel-number">0${i + 1}</span>${label}</dt><dd>${value}</dd></div>`).join("")}</dl>
+            <p class="travel-note">${t.location.travelTimeNote}</p>
           </div>
           <div class="map-card"><div class="map-frame"><iframe src="${embedMapUrl}" title="${t.location.mapTitle}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="map-badge">${icon("pin", 16)} ${t.location.mapBadge}</div></div><a class="map-external" href="${propertyImageUrl}" target="_blank" rel="noreferrer">${t.location.mapButton}<span>${icon("arrow", 16)}</span></a></div>
         </div>
@@ -747,7 +693,7 @@ function render() {
 
     <footer class="site-footer"><div class="container footer-inner"><div><a class="footer-brand" href="#top">Casa La Marina Oasis</a><p>${t.footer.line}</p><p class="footer-private">${t.footer.private}</p></div><div class="footer-right"><p>${t.footer.imageNote}</p><a href="#top">${t.footer.top} ↑</a></div></div></footer>
 
-    <dialog class="lightbox" id="photo-dialog" aria-labelledby="lightbox-title"><button class="lightbox-close" type="button" aria-label="${t.gallery.close}">${icon("check", 18)}</button><div class="lightbox-art">${icon("camera", 34)}</div><p class="eyebrow">${t.gallery.slotLabel}</p><h2 id="lightbox-title"></h2><p>${t.gallery.emptyBody}</p><span class="lightbox-pending">${t.gallery.slotPending}</span></dialog>`;
+    <dialog class="lightbox" id="photo-dialog" aria-labelledby="lightbox-title"><button class="lightbox-close" type="button" aria-label="${t.gallery.close}">${icon("check", 18)}</button><figure class="lightbox-photo"><img id="lightbox-image" src="" alt="" /></figure><p class="eyebrow">${t.gallery.photoHeading}</p><h2 id="lightbox-title"></h2></dialog>`;
 
   bindInteractions(t);
 }
@@ -835,6 +781,9 @@ function bindPhotoCards(t) {
   const dialog = app.querySelector("#photo-dialog");
   app.querySelectorAll("[data-photo-index]").forEach((button) => button.addEventListener("click", () => {
     const item = photoData(t)[Number(button.dataset.photoIndex)];
+    const image = dialog.querySelector("#lightbox-image");
+    image.src = item.src;
+    image.alt = item.label;
     dialog.querySelector("#lightbox-title").textContent = item.label;
     dialog.showModal();
   }));
